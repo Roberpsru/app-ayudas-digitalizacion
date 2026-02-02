@@ -1,0 +1,62 @@
+[
+  {
+    "Variable": "total_mejoras",
+    "Importancia SHAP": 1.9071857929229736
+  },
+  {
+    "Variable": "importe_solicitado_k",
+    "Importancia SHAP": 1.1509535312652588
+  },
+  {
+    "Variable": "Sector_agrupado_Carpintería y explotación de madera",
+    "Importancia SHAP": 0.7778329849243164
+  },
+  {
+    "Variable": "Categoría_Gran empresa",
+    "Importancia SHAP": 0.4912717640399933
+  },
+  {
+    "Variable": "total_tecnologias",
+    "Importancia SHAP": 0.37725046277046204
+  },
+  {
+    "Variable": "Mejoras en la competitividad",
+    "Importancia SHAP": 0.276273638010025
+  },
+  {
+    "Variable": "Temática_Digitalización y tratamiento de datos",
+    "Importancia SHAP": 0.24547354876995087
+  },
+  {
+    "Variable": "es_linea_avanzada",
+    "Importancia SHAP": 0.23171551525592804
+  },
+  {
+    "Variable": "Temática_Digitalización de procesos productivos",
+    "Importancia SHAP": 0.22302058339118958
+  },
+  {
+    "Variable": "TTHH_Araba",
+    "Importancia SHAP": 0.2141648828983307
+  },
+  {
+    "Variable": "Temática_Otros",
+    "Importancia SHAP": 0.1872587651014328
+  },
+  {
+    "Variable": "Sector_agrupado_Fabricación de conservas y productos alimenticios",
+    "Importancia SHAP": 0.17259560525417328
+  },
+  {
+    "Variable": "Sector_agrupado_Comercio - Otros",
+    "Importancia SHAP": 0.1497221291065216
+  },
+  {
+    "Variable": "Temática_SGI / ERP",
+    "Importancia SHAP": 0.11709190160036087
+  },
+  {
+    "Variable": "Temática_Ciberseguridad",
+    "Importancia SHAP": 0.10572391748428345
+  }
+]

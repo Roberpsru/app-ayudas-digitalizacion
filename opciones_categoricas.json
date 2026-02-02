@@ -1,0 +1,37 @@
+{
+  "territorios": [
+    "Araba",
+    "Gipuzkoa",
+    "Bizkaia"
+  ],
+  "sectores": [
+    "Servicios agrícolas, ganaderos, forestales y pesqueros",
+    "Otros sectores",
+    "Comercio al por mayor de productos cárnicos",
+    "Vinos, cerveza y otras bebidas",
+    "Comercio - Otros",
+    "Carpintería y explotación de madera",
+    "Sidrería",
+    "Bodega",
+    "Fabricación de conservas y productos alimenticios",
+    "Productos lácteos"
+  ],
+  "categorias": [
+    "PYME",
+    "Asociaciones",
+    "Gran empresa",
+    "Cooperativa"
+  ],
+  "tematicas": [
+    "Otros",
+    "Digitalización y tratamiento de datos",
+    "Digitalización de procesos productivos",
+    "SGI / ERP",
+    "Comercio electrónico / Desarrollo Web",
+    "Diagnóstico de necesidades",
+    "Digitalización de procesos logísticos",
+    "TicketBAI",
+    "Ciberseguridad",
+    "Desarrollo APP"
+  ]
+}
